@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kontak - Wisata Indonesia</title>
+</head>
+<body bgcolor="#000000" text="#ffffff">
+
+  <!-- ====== SIDEBAR ====== -->
+  <table width="250" align="left" bgcolor="#004d40" height="100%" cellpadding="10">
+    <tr><td><h2 align="center" style="color:white;">Menu</h2></td></tr>
+    <tr><td><a href="index.html" style="color:#e1f5fe;">Beranda</a></td></tr>
+    <tr><td><a href="destinasi.html" style="color:#e1f5fe;">Destinasi</a></td></tr>
+    <tr><td><a href="paket.html" style="color:#e1f5fe;">Paket & Harga</a></td></tr>
+    <tr><td><a href="galeri.html" style="color:#e1f5fe;">Galeri</a></td></tr>
+    <tr><td><a href="kontak.html" style="color:#e1f5fe;">Kontak</a></td></tr>
+  </table>
+
+  <!-- ====== CONTENT ====== -->
+  <div style="margin-left:270px; padding:20px; background-color:rgba(0, 0, 0, 0.6); border-radius:10px;">
+    <h1 align="center">Kontak & Pemesanan</h1>
+    <p align="center">Jika Anda ingin melakukan pemesanan atau membutuhkan informasi lebih lanjut, silakan hubungi kami melalui form di bawah ini:</p>
+
+    <!-- Form Pemesanan -->
+    <form action="submit_form.html" method="post">
+      <label for="name" style="font-size:20px;">Nama</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email" style="font-size:20px;">Email</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message" style="font-size:20px;">Pesan</label><br>
+      <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+      <input type="submit" value="Kirim" style="background-color:#00bcd4; color:white; padding:10px 20px; border:none; border-radius:5px;">
+    </form>
+
+    <p align="center"><a href="index.html" style="color:#00bcd4; text-decoration:none;">Kembali ke Beranda</a></p>
+  </div>
+
+  <!-- ====== FOOTER ====== -->
+  <div align="center" bgcolor="#006064" style="color:white; padding:10px 0;">
+    &copy; 2025 Wisata Indonesia • Telp/WA: 08xx-xxxx-xxxx • Email: info@wisata.id
+  </div>
+
+</body>
+</html>
